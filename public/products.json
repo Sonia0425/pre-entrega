@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Paracetamol 500 mg",
+    "price": 3.5,
+    "description": "Analgésico y antipirético.",
+    "image": "/images/paracetamol.jpg",
+    "requiresPrescription": false
+  },
+  {
+    "id": 2,
+    "name": "Ibuprofeno 400 mg",
+    "price": 4.2,
+    "description": "Antiinflamatorio no esteroideo.",
+    "image": "/images/ibuprofeno.jpg",
+    "requiresPrescription": false
+  },
+  {
+    "id": 3,
+    "name": "Aspirina 100 mg",
+    "price": 2.8,
+    "description": "Analgésico y antiagregante.",
+    "image": "/images/aspirina.jpg",
+    "requiresPrescription": false
+  },
+  {
+    "id": 4,
+    "name": "Antibiótico XYZ 250 mg",
+    "price": 12.0,
+    "description": "Antibiótico. Venta con receta.",
+    "image": "/images/antibiotico.jpg",
+    "requiresPrescription": true
+  },
+  {
+    "id": 5,
+    "name": "Loratadina 10 mg",
+    "price": 5.0,
+    "description": "Antihistamínico para alergias.",
+    "image": "/images/loratadina.jpg",
+    "requiresPrescription": false
+  },
+  {
+    "id": 6,
+    "name": "Omeprazol 20 mg",
+    "price": 6.5,
+    "description": "Inhibidor de la bomba de protones.",
+    "image": "/images/omeprazol.jpg",
+    "requiresPrescription": false
+  }
+]
